@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 CHECKOUTS = {
     "ai-media": ("family-storybook/pipeline/production.py", None),
     "thistle_backend": ("static/plants.html", None),
+    "thistlewick": ("AGENTS.md", "git@github.com:nickblum/thistlewick.git"),
     "hardware": ("AGENTS.md", "git@github.com:nickblum/hardware.git"),
     "terraball": (
         "docs/research/knowledge-data-contract.md",
